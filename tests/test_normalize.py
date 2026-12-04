@@ -10,5 +10,4 @@ def test_preserves_mixed_latin_and_cyrillic_text():
 
 
 def test_empty_or_whitespace_only_text_returns_empty_string():
-    assert normalize_uzbek_text(" 
-	 ") == ""
+    assert normalize_uzbek_text(" \n\t ") == ""
