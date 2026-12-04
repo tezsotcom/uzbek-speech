@@ -2,17 +2,31 @@
 
 Open-source Python infrastructure for Uzbek speech-to-text (STT) and text-to-speech (TTS).
 
-## Mission
+## Our mission
 
-Make Uzbek speech technology easier to build, test, and use by publishing transparent tools, datasets, evaluation methods, and documentation for both Uzbek Latin and Uzbek Cyrillic.
+We believe the future of human-computer interaction is voice. People should be able to speak to technology naturally instead of being limited to a keyboard, especially in their own language.
 
-Uzbek speakers should not have to depend only on opaque or difficult-to-adapt systems. This project will focus on reproducibility, careful documentation, and community contributions from Uzbekistan and beyond.
+Uzbek deserves a strong place in that future. We are building an open, Uzbek-first foundation for speech technology, supporting both Uzbek Latin and Uzbek Cyrillic. The project will publish transparent tools, responsible data practices, evaluation methods, and documentation so that more people can learn, test, and contribute.
+
+## Why we are doing this
+
+Uzbek speakers need speech tools that are easier to understand, adapt, and improve. Existing options can be difficult to customize, may offer limited transparency, and do not always clearly explain their language coverage, data, evaluation, or limitations.
+
+We want to help close that gap with open-source work that is measurable and honest. We will not invent accuracy numbers or pretend that an early experiment is a finished product.
 
 ## Current status
 
-This is a new, early-stage project. It does not claim production accuracy yet. We are starting with a clear Python foundation, public experiments, and measurable benchmarks before promising model quality.
+This is a new, early-stage project. The repository is being started by a beginner developer with the help of Claude. We are learning in public and turning that learning into reusable code, documentation, and benchmarks for future contributors.
 
-The project is being started by a beginner developer with the help of Claude. That is part of the project story: the goal is to learn in public and make the work accessible to other new contributors.
+A GPU is planned for the next stage of development. Once the hardware is available, we plan to run reproducible experiments and document the training process rather than hiding it behind unsupported claims.
+
+Models, datasets, or evaluation artifacts will be published on Hugging Face when they are ready and legally shareable. The link will be added here after the Hugging Face project is created.
+
+## Join us
+
+If you care about the Uzbek language, speech technology, open source, linguistics, education, or accessible voice interfaces, you are welcome here. We are waiting for contributors of every level — developers, language experts, data annotators, testers, documentation writers, and curious beginners.
+
+Open an issue, suggest a dataset, review a translation, improve the documentation, or contribute code. You do not need to be an expert to help build the first open foundation for Uzbek voice technology.
 
 ## Initial goals
 
@@ -28,8 +42,10 @@ The project is being started by a beginner developer with the help of Claude. Th
 2. Add text normalization and audio metadata utilities.
 3. Publish a small, legally usable evaluation set or links to approved datasets.
 4. Add baseline STT and TTS adapters without hiding their limitations.
-5. Build a benchmark report and improve the project with community feedback.
-6. Add an optional TypeScript SDK or web demo after the Python core is stable.
+5. Use the planned GPU for documented, reproducible experiments.
+6. Publish ready artifacts on Hugging Face when licensing and quality checks are complete.
+7. Build a benchmark report and improve the project with community feedback.
+8. Add an optional TypeScript SDK or web demo after the Python core is stable.
 
 ## Principles
 
@@ -37,11 +53,8 @@ The project is being started by a beginner developer with the help of Claude. Th
 - No invented accuracy numbers or unsupported claims.
 - Respect for speaker consent, privacy, and dataset licenses.
 - Uzbek-first usability with English documentation where helpful.
-
-## Contributing
-
-The repository is at the beginning. Issues, documentation improvements, dataset leads, linguistic review, testing, and code contributions are welcome.
+- Learn in public and make it easier for the next contributor.
 
 ## License
 
-MIT License. Dataset and model licenses will be documented separately before distribution.
+The code is released under the MIT License. Dataset and model licenses will be documented separately before distribution.
